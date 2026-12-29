@@ -1,11 +1,29 @@
 # Twin Think AI – Smart City Traffic Stress Prediction
 
-CEN352 Artificial Intelligence project by Gresa Shehu and Asja Lleshi.
+**[Open the live Streamlit app](https://twin-think-ai.streamlit.app)**
+
+Public access was verified successfully in an incognito browser without signing in.
+
+CEN352 Artificial Intelligence project.
 The model was trained on synthetic data for academic purposes.
+
+## Team Contributions
+
+- **Gresa Shehu** handled feature engineering, model optimization, final model evaluation, Streamlit application development and deployment, and GitHub repository management.
+- **Asja Lleshi** handled exploratory data analysis, data preprocessing, initial model training, and model comparison.
+- **Shared responsibilities** included Kaggle experimentation, the project report, and the oral presentation.
 
 ## Run locally
 
-From the project folder in Windows PowerShell, create a virtual environment on first use with `py -3.12 -m venv .venv312`. Then run these commands.
+Install Python 3.12 and Git. In Windows PowerShell, clone the repository and create a virtual environment on first use.
+
+```powershell
+git clone https://github.com/gshehu24-hub/Twin-Think-AI.git
+cd Twin-Think-AI
+py -3.12 -m venv .venv312
+```
+
+From the project folder, install the dependencies and start Streamlit.
 
 ```powershell
 .\.venv312\Scripts\python.exe -m pip install -r requirements.txt
